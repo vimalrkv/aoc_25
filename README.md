@@ -9,4 +9,4 @@ bazel build //day_01:day_01
 bazel run //day_01:day_01
 ```
 
-Each `day_xx` package contains a simple `main.cc` and a `BUILD` file defining a `cc_binary` named `day_xx`.
+Each `day_xx` package contains a simple `main.cpp` and a `BUILD` file defining a `cc_binary` named `day_xx`.
