@@ -1,0 +1,17 @@
+# Enable Bzlmod and default to C++20 across platforms.
+common --enable_bzlmod
+common --enable_platform_specific_config
+
+# POSIX toolchains use the GCC/Clang flag.
+build:linux --cxxopt=-std=c++20
+build:linux --host_cxxopt=-std=c++20
+build:macos --cxxopt=-std=c++20
+build:macos --host_cxxopt=-std=c++20
+
+# Windows needs the MSVC-specific flag when built with that toolchain.
+build:windows --cxxopt=/std:c++20
+build:windows --host_cxxopt=/std:c++20
+
+# Ensure runfiles trees are available (Windows defaults to manifest-only).
+build --enable_runfiles
+test --enable_runfiles
