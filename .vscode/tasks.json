@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build day (Bazel)",
+            "type": "shell",
+            "command": "bazel",
+            "args": [
+                "build",
+                "//day_${input:dayNumber}:day_${input:dayNumber}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always"
+            }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "dayNumber",
+            "type": "promptString",
+            "description": "Day number (e.g. 04)",
+            "default": "04"
+        }
+    ]
+}

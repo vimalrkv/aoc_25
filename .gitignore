@@ -6,7 +6,7 @@ bazel-testlogs/
 .cache*
 
 # VSCode and editor settings (if present)
-.vscode/
+
 external/*
 MODULE.bazel.lock
 */input.txt

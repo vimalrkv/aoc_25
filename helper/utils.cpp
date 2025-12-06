@@ -94,4 +94,16 @@ void printGrid(const std::vector<std::vector<char>> &grid) {
   }
 }
 
+std::vector<std::string> split_string(const std::string &str, char delimiter) {
+  std::vector<std::string> result;
+  std::stringstream ss(str);
+  std::string item;
+
+  while (std::getline(ss, item, delimiter)) {
+    result.push_back(item);
+  }
+
+  return result;
+}
+
 } // namespace helper
